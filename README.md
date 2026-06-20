@@ -1,4 +1,4 @@
-# ✨ AI Habit Predictor — Firebase Edition ✨
+#  AI Habit Predictor — Firebase Edition 
 
 > Transform your daily routines into long-term habits with an intelligent, offline-first Flutter application powered by on-device AI predictions and Cloud Firebase.
 
